@@ -1,4 +1,4 @@
-# EnglishHelper
+# English Helper
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,13 +64,13 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-EnglishHelper is an impact‑first, for‑profit EdTech enterprise delivering AI‑powered English learning solutions. It offers a suite of products—including Reading & Comprehension Assistant and Subject‑Based Learning tools—to learners of all ages worldwide, targeting K‑12, higher education, corporate and publishing sectors. The platform leverages neuroscience‑backed methods and adaptive AI to improve literacy, accessibility, and engagement across multiple languages and regions.
+EnglishHelper provides AI‑powered English learning solutions for learners of all ages. Their platform offers reading and comprehension assistants, subject‑based learning tools, and school‑edition products that help develop listening, speaking, reading, and writing skills. The company serves K‑12 institutions, individual learners, and educational partners, emphasizing curriculum‑aligned support and research‑backed methodologies to improve foundational language abilities.
 
-**Areas:** English Learning · K-12 · Subject-Based Learning · Reading Comprehension
+**Areas:** Company · Education · AI · LanguageLearning · EdTech
 
-## EnglishHelper on APIs.io
+## English Helper on APIs.io
 
-Everything profiled for EnglishHelper is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/english-helper/](https://apis.io/providers/english-helper/)** — or go straight to one of the APIs or properties below.
+Everything profiled for English Helper is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/english-helper/](https://apis.io/providers/english-helper/)** — or go straight to one of the APIs or properties below.
 
 ### Published properties
 
@@ -80,7 +80,7 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [EnglishHelper Domain Security](https://apis.io/security/english-helper/english-helper-domain-security/)
+- [English Helper Domain Security](https://apis.io/security/english-helper/english-helper-domain-security/)
 
 ## Where to find this API
 
@@ -88,20 +88,22 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.englishhelper.com/)
 - [Support](https://support.englishhelper.com/portal/en/home)
+- [Terms of service](https://www.englishhelper.com/terms-condition/)
+- [Privacy policy](https://www.englishhelper.com/privacy/)
 - [GitHub](https://github.com/englishhelper)
 
 ## API Evangelist rating
 
-**Kin Score 2.9** — minimal · rubric 0.30.0 · scored 2026-12-01
+**Kin Score 7.8** — minimal · rubric 0.30.0 · scored 2026-12-01
 
 | Facet | Score |
 |---|---|
-| Discoverability | 35.7 |
+| Discoverability | 44.6 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
 | Operational transparency | 4.8 |
 | Developer ergonomics | 4.8 |
-| Access clarity | 0.0 |
+| Access clarity | 17.0 |
 
 **Agent readiness 0.0** — human-only
 
@@ -134,7 +136,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Markdown Negotiation | na |
 | Unattended Agent Grants | na |
 
-**Regulatory alignment 0.0** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 7.3** — Education & Research
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/english-helper/](https://apis.io/providers/english-helper/).
 
@@ -142,7 +144,7 @@ The rubric is published at [github.com/api-evangelist/kin-score](https://github.
 
 API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
 
-The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for EnglishHelper: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for English Helper: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
 
 ## Open an issue
 
